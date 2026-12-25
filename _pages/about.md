@@ -16,7 +16,7 @@ social: true  # includes social icons at the bottom of the page
 
 professional_services: |
   - I regularly serve on the Technical Program Committees of **ACM SIGMETRICS**, **IEEE INFOCOM**, and **ACM e-Energy**.
-  - I served as an area chair and a reviewer for AI conferences including **NeurIPS**, **ICML**, and **ICLR**. I also served as a reviewer for ACM/IEEE journals. 
+  - I served as an area chair or a reviewer for AI conferences including **NeurIPS**, **ICML**, and **ICLR**. I also served as a reviewer for ACM/IEEE journals. 
 
 contact: |
   **Email**<br>
