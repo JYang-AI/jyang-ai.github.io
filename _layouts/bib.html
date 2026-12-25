@@ -52,7 +52,7 @@
               {%- assign author_is_self = true -%}
             {%- endif -%}
           {%- endif -%}
-          {%- if author_full_name == "Jiaqi Wen" -%}
+          {%- if author_full_name == "Jiaqi Wen" or author_full_name == "Xi Chen" -%}
             {%- assign author_is_student = true -%}
           {%- endif -%}
           {%- if author_full_name == "Mostafa Mushsharat" -%}
@@ -75,19 +75,24 @@
             {%- if forloop.first == false -%},&nbsp;{%- endif -%}
             {%- if forloop.last and author_array_limit == author_array_size -%}and&nbsp;{%- endif -%}
           {%- endif -%}
+          {%- if page.selected_papers -%}
+            {%- assign display_name = author_full_name -%}
+          {%- else -%}
+            {%- assign display_name = author.first | append: " " | append: author.last -%}
+          {%- endif -%}
           {%- if author_is_self -%}
-            <strong>{{author.first}} {{author.last}}</strong>
-          {%- elsif author_is_student -%}
+            <strong>{{ display_name }}</strong>
+          {%- elsif author_is_student and page.selected_papers != true -%}
             {%- if coauthor_url -%}
-              <a href="{{coauthor_url}}"><span style="text-decoration: underline; text-underline-offset: 2px;">{{author.first}} {{author.last}}</span></a>
+              <a href="{{coauthor_url}}"><span style="text-decoration: underline; text-underline-offset: 2px;">{{ display_name }}</span></a>
             {%- else -%}
-              <span style="text-decoration: underline; text-underline-offset: 2px;">{{author.first}} {{author.last}}</span>
+              <span style="text-decoration: underline; text-underline-offset: 2px;">{{ display_name }}</span>
             {%- endif -%}
           {%- else -%}
             {%- if coauthor_url -%}
-              <a href="{{coauthor_url}}">{{author.first}} {{author.last}}</a>
+              <a href="{{coauthor_url}}">{{ display_name }}</a>
             {%- else -%}
-              {{author.first}} {{author.last}}
+              {{ display_name }}
             {%- endif -%}
           {%- endif -%}
         {%- endfor -%}
@@ -149,6 +154,9 @@
         <div class="periodical">
           {{ periodical | strip }}
         </div>
+        {% if entry.award %}
+        <div class="publication-award">{{ entry.award | escape }}</div>
+        {% endif %}
         <div class="periodical">
           {{ entry.note | strip }}
         </div>

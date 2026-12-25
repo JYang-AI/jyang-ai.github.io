@@ -1067,3 +1067,60 @@ nav[data-toggle="toc"] {
 #toc-sidebar {
   z-index: 1;
 }
+
+:root {
+  --publication-link-color: #006ac7;
+  --publication-label-bg: #eaf3fc;
+  --publication-award-color: #b42318;
+}
+
+html[data-theme='dark'] {
+  --publication-link-color: #69c6ff;
+  --publication-label-bg: #193349;
+  --publication-award-color: #ff9990;
+}
+
+.publications ol.bibliography .abbr abbr.badge {
+  background-color: var(--publication-label-bg);
+  color: var(--publication-link-color) !important;
+  box-shadow: none;
+}
+
+.publications .publication-award {
+  color: var(--publication-award-color);
+}
+
+#homepage {
+  --homepage-link-color: #1d4e89;
+  --homepage-footer-link-color: #8bbcff;
+}
+
+html[data-theme='dark'] #homepage {
+  --homepage-link-color: #8bbcff;
+  --homepage-footer-link-color: #1d4e89;
+}
+
+#homepage .publication-links,
+#homepage .news {
+  --homepage-link-color: var(--publication-link-color);
+}
+
+.news table.table a {
+  color: var(--publication-link-color);
+  font-weight: 400;
+}
+
+#homepage footer.fixed-bottom {
+  --homepage-link-color: var(--homepage-footer-link-color);
+}
+
+/* Apply the page color to inline heading links and theme-styled navigation, too. */
+#homepage a[href] {
+  color: var(--homepage-link-color) !important;
+}
+
+#homepage a[href] strong,
+#homepage a[href] span,
+#homepage a[href] i::before {
+  color: inherit;
+}
