@@ -15,8 +15,8 @@ selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true  # includes social icons at the bottom of the page
 
 professional_services: |
-  - I regularly serve on the Technical Program Committees of **ACM SIGMETRICS**, **IEEE INFOCOM**, and **ACM e-Energy**.
-  - I served as an area chair or a reviewer for AI conferences including **NeurIPS**, **ICML**, and **ICLR**. I also served as a reviewer for ACM/IEEE journals. 
+  - I regularly serve on the Technical Program Committees of [ACM SIGMETRICS](https://www.sigmetrics.org/), [IEEE INFOCOM](https://infocom2027.ieee-infocom.org/), and [ACM e-Energy](https://www.e-energy-conf.org/).
+  - I served as an area chair or a reviewer for AI conferences including [NeurIPS](https://neurips.cc/), [ICML](https://icml.cc/), and [ICLR](https://iclr.cc/). I also served as a reviewer for ACM/IEEE journals.
 
 contact: |
   **Email**<br>

@@ -1093,6 +1093,7 @@ html[data-theme='dark'] {
 }
 
 #homepage .student-openings {
+  color: var(--site-link-color);
   background-color: var(--openings-bg);
   border-radius: 0.2em;
   padding: 0.05em 0.25em;
