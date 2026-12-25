@@ -258,21 +258,19 @@ blockquote {
   }
 
   .navbar-nav .nav-item .nav-link {
-    color: var(--global-text-color);
+    color: var(--site-link-color);
 
-    &:hover {
-      color: var(--global-hover-color);
+    &:hover,
+    &:focus {
+      color: var(--site-link-color);
+      text-decoration: underline;
     }
   }
 
   .navbar-nav .nav-item.active>.nav-link {
     background-color: inherit;
     font-weight: bolder;
-    color: var(--global-theme-color);
-
-    &:hover {
-      color: var(--global-hover-color);
-    }
+    color: var(--site-link-color);
   }
 
   .navbar-brand.social {
@@ -1069,12 +1067,16 @@ nav[data-toggle="toc"] {
 }
 
 :root {
+  --site-link-color: #1d4e89;
+  --openings-bg: #f1eafa;
   --publication-link-color: #006ac7;
   --publication-label-bg: #eaf3fc;
   --publication-award-color: #b42318;
 }
 
 html[data-theme='dark'] {
+  --site-link-color: #8bbcff;
+  --openings-bg: #352845;
   --publication-link-color: #69c6ff;
   --publication-label-bg: #193349;
   --publication-award-color: #ff9990;
@@ -1090,13 +1092,18 @@ html[data-theme='dark'] {
   color: var(--publication-award-color);
 }
 
+#homepage .student-openings {
+  background-color: var(--openings-bg);
+  border-radius: 0.2em;
+  padding: 0.05em 0.25em;
+}
+
 #homepage {
-  --homepage-link-color: #1d4e89;
+  --homepage-link-color: var(--site-link-color);
   --homepage-footer-link-color: #8bbcff;
 }
 
 html[data-theme='dark'] #homepage {
-  --homepage-link-color: #8bbcff;
   --homepage-footer-link-color: #1d4e89;
 }
 

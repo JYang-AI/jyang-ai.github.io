@@ -34,6 +34,6 @@ nav_order: 4
 **Openings**
 
 The research of our lab focuses on trustworthy ML/AI, generative models, and learning for computing systems. 
-If you are interested in working with me, please send me an email (jianyiyang.ai@gmail.com or jyang71@central.uh.edu) with your CV and official transcripts. Please start you email title with "Application for AI@UH".
+If you are interested in working with me, please send me an email (jianyiyang.ai@gmail.com or jyang71@central.uh.edu) with your CV and official transcripts.
 
 
